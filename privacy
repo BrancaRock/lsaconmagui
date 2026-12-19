@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LSA con Magui - Privacidad y Términos</title>
+<style>
+    body {
+        background-color: #16042E;
+        color: #FFFFFF;
+        font-family: sans-serif;
+        margin: 0;
+        padding: 24px;
+        line-height: 1.6;
+    }
+    h1 {
+        color: #C77DFF;
+        font-size: 24px;
+    }
+    h2 {
+        color: #9D4EDD;
+        font-size: 18px;
+        margin-top: 28px;
+    }
+    p {
+        color: #EDE6F7;
+        font-size: 15px;
+    }
+    .fecha {
+        color: #CDBFE0;
+        font-size: 13px;
+    }
+    hr {
+        border: none;
+        border-top: 1px solid #5A4570;
+        margin: 36px 0;
+    }
+</style>
+</head>
+<body>
+
+<h1>Política de Privacidad</h1>
+<p class="fecha">Última actualización: diciembre de 2026</p>
+
+<h2>1. Datos que recopilamos</h2>
+<p>Al iniciar sesión con tu cuenta de Google, nuestro proveedor de autenticación (Supabase) almacena tu dirección de correo electrónico y un identificador único de usuario. No recopilamos ni utilizamos tu nombre ni tu foto de perfil.</p>
+
+<h2>2. Datos de aprendizaje</h2>
+<p>Guardamos tu progreso dentro de la aplicación, como las lecciones completadas y tu avance en el aprendizaje de Lengua de Señas Argentina. Esto permite que recuperes tu progreso si cambiás de dispositivo o reinstalás la aplicación.</p>
+
+<h2>3. Uso de los datos</h2>
+<p>Tus datos se utilizan únicamente para identificar tu cuenta y sincronizar tu progreso. No los usamos con fines publicitarios.</p>
+
+<h2>4. Venta de datos</h2>
+<p>No vendemos, alquilamos ni compartimos tus datos personales con terceros con fines comerciales. Jamás. Ni al mejor postor ni a ningún postor.</p>
+
+<h2>5. Proveedores</h2>
+<p>Utilizamos Supabase como proveedor de autenticación y base de datos. Su tratamiento de datos se rige por su propia política de privacidad.</p>
+
+<h2>6. Eliminación de datos</h2>
+<p>Podés solicitar la eliminación de tu cuenta y de todos tus datos asociados en cualquier momento escribiéndonos al correo de contacto indicado en la aplicación.</p>
+
+<h2>7. Cambios</h2>
+<p>Si esta política cambia, actualizaremos esta página y la fecha indicada arriba.</p>
+
+<hr>
+
+<h1>Términos y Condiciones</h1>
+
+<h2>1. Uso de la aplicación</h2>
+<p>LSA con Magui es una aplicación educativa para aprender Lengua de Señas Argentina.</p>
+
+<h2>2. Contenido educativo</h2>
+<p>El contenido es con fines de aprendizaje y puede contener errores; no reemplaza la formación con instructores calificados ni la comunicación con la comunidad sorda.</p>
+
+<h2>3. Tu cuenta</h2>
+<p>Sos responsable de mantener la seguridad de tu cuenta de Google.</p>
+
+<h2>4. Uso indebido</h2>
+<p>No está permitido usar la aplicación con fines ilícitos ni intentar acceder a datos de otros usuarios.</p>
+
+<h2>5. Cambios en el servicio</h2>
+<p>Podemos actualizar o discontinuar funciones de la aplicación en cualquier momento.</p>
+
+</body>
+</html>
